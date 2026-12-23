@@ -1,0 +1,6 @@
+{
+  "name": "CONSULTORIODRCHUNG",
+  "description": "Plataforma digital y consultorio médico del Dr. Chung con agenda de citas en línea, especialidades, testimonios verificados y atención confidencial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
